@@ -1,0 +1,27 @@
+# Normalizacion de fin de linea: el repositorio guarda LF, el checkout usa lo
+# nativo del sistema. Evita diffs completos entre Windows y macOS/Linux.
+* text=auto eol=lf
+
+# Scripts que deben conservar su terminacion original
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.ps1  text eol=crlf
+*.sh   text eol=lf
+
+# Binarios: nunca aplicar normalizacion ni intentar diff textual
+*.docx binary
+*.pdf  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.webp binary
+*.ico  binary
+*.ttf  binary
+*.otf  binary
+*.jar  binary
+*.keystore binary
+
+# Lockfiles: colapsados en la vista de diff de GitHub
+package-lock.json linguist-generated=true
+pnpm-lock.yaml    linguist-generated=true
+pubspec.lock      linguist-generated=true

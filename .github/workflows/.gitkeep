@@ -1,0 +1,2 @@
+# Los workflows de CI/CD (ci-backend, ci-app, ci-panel, deploy-staging, release)
+# se definen en la rama chore/ci-cd, seccion 7.5 del SRS.

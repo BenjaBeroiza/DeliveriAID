@@ -1,0 +1,84 @@
+# ---------------------------------------------------------------------------
+# Instrucciones locales de asistente (uso personal, no versionado)
+# ---------------------------------------------------------------------------
+CLAUDE.md
+.claude/
+
+# ---------------------------------------------------------------------------
+# Secretos y variables de entorno  (RNF-06, RNF-13: nunca versionar credenciales)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+google-services.json
+GoogleService-Info.plist
+serviceAccountKey*.json
+firebase-adminsdk*.json
+
+# ---------------------------------------------------------------------------
+# Node / TypeScript  (backend, panel, packages)
+# ---------------------------------------------------------------------------
+node_modules/
+dist/
+build/
+coverage/
+.turbo/
+.vite/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Prisma
+prisma/*.db
+prisma/*.db-journal
+prisma/migrations/dev.db*
+
+# ---------------------------------------------------------------------------
+# Flutter / Dart / Android  (app)
+# ---------------------------------------------------------------------------
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+*.iml
+local.properties
+key.properties
+app/android/.gradle/
+app/android/captures/
+app/android/app/release/
+app/ios/Pods/
+app/ios/.symlinks/
+*.apk
+*.aab
+
+# ---------------------------------------------------------------------------
+# Editores y sistema operativo
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.recommended.json
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# Temporales
+# ---------------------------------------------------------------------------
+*.log
+tmp/
+temp/
+.cache/
